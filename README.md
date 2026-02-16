@@ -14,6 +14,6 @@ Une application web simple pour gérer des employés, démontrant les principes 
 - Bootstrap 5(Interface UI)
 
 ## ⚙️ Installation
-1. Cloner le dépôt : `git clone https://github.com/ton-pseudo/nom-du-repo.git`
+1. Cloner le dépôt : `https://github.com/Doha-brd/php-crud-poo.git`
 2. Importer le fichier `database.sql` dans votre MySQL.
 3. Configurer les accès dans `Database.php`.
